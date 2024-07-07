@@ -107,10 +107,6 @@ To start the project locally, run:
 npm start
 ```
 
-
-Sure! Here’s the additional content formatted in markdown:
-
-```markdown
 ## Using the Platform
 
 ### Connecting MetaMask
@@ -171,4 +167,3 @@ We welcome contributions from the community! Please read our [Contributing Guide
 ## Contact
 
 If you have any questions or suggestions, feel free to reach out to us at [jollysimsiddhi@gmail.com](mailto:jollysimsiddhi@gmail.com).
-```
