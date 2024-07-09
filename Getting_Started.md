@@ -74,7 +74,7 @@ Follow these steps to set up the project on your local machine:
     - Use the following commands to create and register a space:
 
     ```sh
-    w3 space create JollySimSiddhi
+    w3 space create MySimSiddhi
     w3 space register --email <your_email>
     ```
 
