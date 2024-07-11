@@ -1,5 +1,3 @@
-```user guide```
-
 # Sim Siddhi User Guide
 
 ## Data Share Rewards
@@ -16,9 +14,10 @@
     Your Sim Siddhi console is where you monitor and manage your smart home devices and data. Monitor your home's energy usage, security, water quality and consumption, garden, pets and more from a web browser.  Use all your collected data to see otherwise hidden relationships and optimize your home for abundance and security.  Use the console to share your data with the community and earn rewards for contributing to the ecosystem.  The console is your gateway to a more efficient, sustainable life.  Keep your data decent!
 
 ## The Community
-    **Micro Lending:** Share your financial data to improve financial planning, provide insights into personal spending habits, and allow for microlending opportunities to present themselves.
-    **Contact Engagement:** The Contact List is a foundation of every good community!  Reach out if you're not sure what this is all about or how to get better situated!  Offer your time in an "office hours" type structure and see what civic engagement opportunities present themselves! Log your office hours for tokens you can use to exchange for goods and services in the global smarthome community!
-    **Voting:** Proposals by the community are voted on. Each verified SmartHome Steward has the right to bring forth any proposal and has one vote in the proposals for ecosystems in which they contribute data.   
+
+**Micro Lending:** Share your financial data to improve financial planning, provide insights into personal spending habits, and allow for microlending opportunities to present themselves.
+**Contact Engagement:** The Contact List is a foundation of every good community!  Reach out if you're not sure what this is all about or how to get better situated!  Offer your time in an "office hours" type structure and see what civic engagement opportunities present themselves! Log your office hours for tokens you can use to exchange for goods and services in the global smarthome community!
+**Voting:** Proposals by the community are voted on. Each verified SmartHome Steward has the right to bring forth any proposal and has one vote in the proposals for ecosystems in which they contribute data.   
 
 ## The Future
     The future of smart home technology is decentralized.  As homes around the world begin to share their data openly with each other in a trustless system, large amounts of value currently locked up within various organizational silos will be unlocked and disbursed amongst the global community of smart home owners who choose to keep their data decentralized.  Home is where the heart is.  Keep your data decent!
