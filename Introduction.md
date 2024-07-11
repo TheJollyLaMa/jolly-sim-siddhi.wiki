@@ -22,7 +22,7 @@ As homes around the world begin to share their data openly with each other in a 
 Home is where the heart is.
 
 
-# Rewards Opportunities
+# 💰 Rewards Opportunities <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="30" height="30">
 
 - **Contact List:** Share your email and/or contact information.
 - **Location:** Share your location data to improve local services and provide better recommendations.
@@ -35,14 +35,14 @@ Home is where the heart is.
 - **Social Media:** Share social media data for insights into personal interests and preferences. Locate supply demand imbalances in your local area.
 - **Financial Data:** Share financial data to improve financial planning and provide insights into personal spending habits.
 
-# Project Developement Needs and Opportunities
+# 🛠️ Project Developement Needs and Opportunities
 
 - **Local Steward:** Whatever we're going to do together ... it starts right at our homes!  So ... What do you need to make this REAL for you?  At Your home? What are some important data points you can collect manually? Where is automation possible and useful?  What data do you need to make your home more secure?  What data do you need to make your home more efficient?  What data do you need to make your home more fun?  What data do you need to make your home more abundant?  What data do you need to make your home more healthy?  What data do you need to make your home more social?  What data do you need to make your home more financially secure? 
 - **Global Steward:** What data does the world need to pay attention to that we can collect right at home?  What data will be useful for the world's smarthomes?  Oracles will need to be envisioned and codified.  See a relationship worth notifying everybody about?  See an area of the world badly in need of smarter homes?  Notice some homes that are living in the dark ages of web2 and could use some help realizing their inherant abundance?
 - **Developer:** We need developers to help us build the tools that will make this possible.  Localized actuation, Globalized Oracles, walk the walk and talk the talk, jacks of all trades willing to wear many different hats and create peace in the midst of danger. Computational, Social, Infrastucturl - all hands on deck!
 
 
-# SmartHome Console
+# 🖥️ SmartHome Console
 Soon to come! A console for managing your smart home devicees and data. Monitor your home's energy usage, security, water quality and consumption, garden, pets and more from a web browser. 
 
 # 🔮 Consult the Oracles 🔮
