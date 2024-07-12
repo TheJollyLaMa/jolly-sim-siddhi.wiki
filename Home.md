@@ -9,6 +9,6 @@ Welcome to the Jolly Sim Siddhi wiki!
 - [Developer Guide](Developer_Guide.md)
 - [UCAN and Decentralized Identity](UCAN-and-Decentralized-Identity.md)
 - [Smart Home Data and Rewards](Smart-Home-Data-and-Rewards.md)
-- [Roadmap and Milestones](Roadmap-and-Milestones.md)
+- [Roadmap and Milestones](Roadmap_And_Milestones.md)
 - [FAQs](FAQs.md)
 - [Contact and Support](Contact-and-Support.md)
