@@ -17,4 +17,4 @@ Welcome to the Jolly Sim Siddhi wiki!
 - [FAQs](FAQs.md)
 - [Contact and Support](Contact-and-Support.md)
 
-## 🏡 [SmartHome Library](https://github.com/TheJollyLaMa/jolly-sim-siddhi-react/wiki/Library.md) 📚
+## 🏡 [SmartHome Library](https://github.com/TheJollyLaMa/jolly-sim-siddhi-react/wiki/Library) 📚
