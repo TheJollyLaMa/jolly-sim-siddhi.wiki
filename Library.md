@@ -1,5 +1,3 @@
-// sim siddhi library in markdown format
-
 # SmartHome Library
 
 ## The Energy Around Us
