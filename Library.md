@@ -69,3 +69,9 @@
 ## Social Media
 - [Social Security]()
     Share social media data for insights into personal interests and preferences. Locate supply demand imbalances in your local area.  Organize local events and value capture opportunities based on data collected on newsfeeds and analytics.
+
+## Decent Education
+- [Decent Education]()
+    Share your educational data to improve global education.  Take Decent classes - where your class work and grades are transcribed in a decentralized data structure. Never mess around with transcripts again. Give underserved communities credit based on their Decent Education Data. Break down educational barriers of age and gender and socioeconomic class.  Learn what inspires you and let a Decent Smart Home algorithm use your education to make suggestions for an ideal and abundant way of life - wherever you are on Earth this year.
+- [Decent Transcripts]()
+    Share your educational data to improve global education and notarize your achievements. 
