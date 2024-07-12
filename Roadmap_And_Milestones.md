@@ -1,1 +1,1 @@
-[Lucid Chart](https://lucid.app/lucidchart/afd207a0-9c1e-48b1-8e2c-1e928313d4f8/edit?viewport_loc=24097%2C-5787%2C12943%2C6767%2C0_0&invitationId=inv_b12e859f-c7da-420e-9f69-05f3602af9d5)
+[ 🪬 Lucid Chart 🪬](https://lucid.app/lucidchart/afd207a0-9c1e-48b1-8e2c-1e928313d4f8/edit?viewport_loc=24097%2C-5787%2C12943%2C6767%2C0_0&invitationId=inv_b12e859f-c7da-420e-9f69-05f3602af9d5)
