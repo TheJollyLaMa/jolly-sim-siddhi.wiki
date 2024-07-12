@@ -17,4 +17,4 @@ Welcome to the Jolly Sim Siddhi wiki!
 - [FAQs](FAQs.md)
 - [Contact and Support](Contact-and-Support.md)
 
-## 📖 [SmartHome Library](Library.md) 📚
+## 🏡 [SmartHome Library](Library.md) 📚
