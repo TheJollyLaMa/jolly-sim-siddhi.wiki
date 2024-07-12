@@ -4,7 +4,7 @@ Welcome to the Jolly Sim Siddhi wiki!
 
 ### Show your support 
 - [Star this repository](https://img.shields.io/github/stars/TheJollyLaMa/jolly-sim-siddhi-react?style=social)
-- [MintMe](https://mintme.com/token/DecentSmartHome)
+- [MintMe](https://www.mintme.com/token/DecentSmartHomes)
 
 ## Table of Contents
 - [Introduction](Introduction.md)
