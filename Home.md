@@ -12,3 +12,5 @@ Welcome to the Jolly Sim Siddhi wiki!
 - [Roadmap and Milestones](Roadmap_And_Milestones.md)
 - [FAQs](FAQs.md)
 - [Contact and Support](Contact-and-Support.md)
+
+## 📖 [Library](Library.md) 📚
