@@ -23,3 +23,20 @@ Your Sim Siddhi console is where you monitor and manage your smart home devices 
 
 ## The Future
 The future of smart home technology is decentralized.  As homes around the world begin to share their data openly with each other in a trustless system, large amounts of value currently locked up within various organizational silos will be unlocked and disbursed amongst the global community of smart home owners who choose to keep their data decentralized.  Home is where the heart is.  Keep your data decent!
+
+
+
+
+
+
+
+## ✨ ☄️ Extra Features ☄️ ✨ 
+With Sim Siddhi running locally on your machine and your wallet connected, extra features are available! New ones will be tried out from time to time and they will be listed here.
+
+### Youtube Transcribe
+    If your wallet has access, a youtube icon will appear in the bottom right corner.  You must have a GoogleAPIs.json file with proper credentials for the google speech API. Then ...
+
+	•	Click the YouTube icon on the bottom toolbar.
+	•	Enter the YouTube link of the video you want to transcribe.
+	•	Click the “Transcribe” button.
+	•	The transcription process will start, and the resulting text file will be saved automatically.
