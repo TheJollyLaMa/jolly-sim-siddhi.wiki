@@ -34,9 +34,9 @@ The future of smart home technology is decentralized.  As homes around the world
 With Sim Siddhi running locally on your machine and your wallet connected, extra features are available! New ones will be tried out from time to time and they will be listed here.
 
 ### Youtube Transcribe
-    If your wallet has access, a youtube icon will appear in the bottom right corner.  You must have a GoogleAPIs.json file with proper credentials for the google speech API. Then ...
+If your wallet has access, a youtube icon will appear in the bottom right corner.  You must have a GoogleAPIs.json file with proper credentials for the google speech API. Then ...
 
-	•	Click the YouTube icon on the bottom toolbar.
-	•	Enter the YouTube link of the video you want to transcribe.
-	•	Click the “Transcribe” button.
-	•	The transcription process will start, and the resulting text file will be saved automatically.
+•	Click the YouTube icon on the bottom toolbar.
+•	Enter the YouTube link of the video you want to transcribe.
+•	Click the “Transcribe” button.
+•	The transcription process will start, and the resulting text file will be saved automatically.
