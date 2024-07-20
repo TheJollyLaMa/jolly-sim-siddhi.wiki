@@ -26,10 +26,13 @@ Home is where the heart is.
 
 - **Contact List:** Share your email and/or contact information.
 - **Location:** Share your location data to improve local services and provide better recommendations.
+- **Land Survey:** Share your land survey data to improve land management and provide insights into land use.
+- **Water Survey:** Share your water survey data to monitor water quality and consumption.
 - **Computing Capabilities:** Share your computing and internet stats for offers to contribute to distributed computing projects.
 - **Energy Optimization:** Share your energy usage data to help optimize energy consumption and bring awareness to alternative forms of energy.
 - **Security Monitoring:** Contribute security data to improve home security systems and prevent potential threats.
 - **Food Forest Menu:** Share your food forest data to improve food security and provide insights into local food production.
+- **World Seed Bank:** Share your seed data to improve seed diversity and provide insights into local plant species.
 - **Fun Gus map:** Share your mushroom data to help Earth preserve and improve the health of its soil.
 - **Health Insights:** Share health data to improve health monitoring and provide insights into personal well-being.
 - **Social Media:** Share social media data for insights into personal interests and preferences. Locate supply demand imbalances in your local area.
