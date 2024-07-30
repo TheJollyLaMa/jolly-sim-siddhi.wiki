@@ -35,7 +35,7 @@ With Sim Siddhi running locally on your machine and your wallet connected, extra
 
 ### Youtube Transcribe
 <div align="center">
-    <img src="../public/assets/YouTube_Logo.png" alt="Youtube Logo" width="30" height="30">
+    <img src="../public/assets/Youtube_Logo.png" alt="Youtube Logo" width="30" height="30">
 </div>
 If your wallet has access, a youtube icon will appear in the bottom right corner.  You must have a GoogleAPIs.json file with proper credentials for the google speech API. Then ...
 
