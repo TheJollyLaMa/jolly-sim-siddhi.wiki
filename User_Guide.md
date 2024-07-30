@@ -34,9 +34,25 @@ The future of smart home technology is decentralized.  As homes around the world
 With Sim Siddhi running locally on your machine and your wallet connected, extra features are available! New ones will be tried out from time to time and they will be listed here.
 
 ### Youtube Transcribe
+<div align="center">
+    <img src="../public/assets/YouTube_Logo.png" alt="Youtube Logo" width="30" height="30">
+</div>
 If your wallet has access, a youtube icon will appear in the bottom right corner.  You must have a GoogleAPIs.json file with proper credentials for the google speech API. Then ...
 
 •	Click the YouTube icon on the bottom toolbar.
 •	Enter the YouTube link of the video you want to transcribe.
 •	Click the “Transcribe” button.
 •	The transcription process will start, and the resulting text file will be saved automatically.
+
+### OpenAI 
+<div align="center">
+    <img src="https://bafybeia7dr3aeh53mmqxnpwfga2zflp2u6msvwih4iiziwrfxct5ti4of4.ipfs.w3s.link/SimSiddhiChat.png" alt="SimSiddhi OpenAi Logo" width="30" height="30">
+</div>
+
+
+If your wallet has access, an OpenAI icon will appear in the bottom right corner.  You must have a .openai file with proper credentials for the OpenAI API. Then ...
+
+•	Click the OpenAI icon on the bottom toolbar.
+•	Chat with the Ai Assistant about your smarthome and get suggestions on how to improve your home and your life within the Decent Smart Home ecosystem.
+•	Enter brand new data you want the Sim Siddhi Oracle to consider in your conversation.
+•	Get real wacky Marty McFly and Transcribe a Youtube video to feed into the Sim Siddhi Oracle for context with your latest data!  Woooahhhhhhh....

@@ -3,18 +3,19 @@
 Welcome to the Jolly Sim Siddhi wiki!
 
 ### Show your support 
-- [Star this repository](https://img.shields.io/github/stars/TheJollyLaMa/jolly-sim-siddhi-react?style=social)
+- [Star this repository](https://img.shields.io/github/stars/TheJollyLaMa/jolly-sim-siddhi?style=social)
 - [MintMe](https://www.mintme.com/token/DecentSmartHomes)
+- [Reach Out](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Contact-and-Support)
 
 ## Table of Contents
-- [Introduction](Introduction.md)
-- [Getting Started](https://github.com/TheJollyLaMa/jolly-sim-siddhi-react/wiki/Getting_Started)
-- [User Guide](User_Guide.md)
-- [Developer Guide](Developer_Guide.md)
-- [UCAN and Decentralized Identity](UCAN_And_Decentralized_Identity.md)
-- [Smart Home Data and Rewards](SmartHome_Data_And_Rewards.md)
-- [Roadmap and Milestones](Roadmap_And_Milestones.md)
-- [FAQs](FAQs.md)
-- [Contact and Support](Contact-and-Support.md)
+- [Introduction](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Introduction)
+- [Getting Started](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Getting_Started)
+- [User Guide](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/User_Guide)
+- [Developer Guide](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Developer_Guide)
+- [UCAN and Decentralized Identity](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/UCAN_And_Decentralized_Identity)
+- [Smart Home Data and Rewards](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/SmartHome_Data_And_Rewards)
+- [Roadmap and Milestones](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Roadmap_And_Milestones)
+- [FAQs](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/FAQs)
+- [Contact and Support](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Contact-and-Support)
 
-## 🏡 [SmartHome Library](https://github.com/TheJollyLaMa/jolly-sim-siddhi-react/wiki/Library) 📚
+## 🏡 [SmartHome Library](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Library) 📚

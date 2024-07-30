@@ -51,12 +51,14 @@ Follow these steps to set up the project on your local machine:
 
 3. **Set Up Environment Variables**
 
-    Create a `.env` file in the root directory and add the following environment variables. These will be used to interact with your web3.storage account:
+    Create a `.env` file in the root directory and add the following environment variables. These will be used to interact with your web3.storage account and some other Decent and Smart Home features.:
 
     ```env
-    W3UP_KEY=<your_private_key>
-    W3UP_KEY_PRIVATE=<your_private_key>
-    JOLLYSIMSIDDHI_SPACE_PROOF=<your_space_proof>
+        AGENT_DID= 
+        PRIVATE_KEY=
+        W3UP_KEY_PRIVATE=
+        OPENAI_API_KEY=
+        OPENAI_PROJECT_ID=
     ```
 
 ---
@@ -128,6 +130,21 @@ npm start
    - After submitting, verify your email address.
    - Share the content hash of your email data stored on web3.storage.
 
+### Using Youtube Transcribe
+
+1. **Google APIS json**
+    - Ensure you have a GoogleAPIs.json file with proper credentials for the Google Speech-to-Text API.
+2. **Open up the Input bar**
+    - Click the YouTube icon on the bottom toolbar.
+3. **Enter the YouTube link of the video you want to transcribe**
+4. **Click the “Transcribe” button**
+    - The transcription process will start, and the resulting text file will be saved automatically to the /server/routes folder as transcribe.txt.  Rename it if you want to keep it. It will be overwritten the next transcription.
+
+### Using The Sim Siddhi God Oracle (OpenAI)
+
+1. **New Feature !Standby!**
+
+
 ---
 
 ## Additional Information
@@ -153,6 +170,12 @@ If you encounter any issues, refer to the following steps:
    - Make sure all dependencies are installed correctly using `npm install`.
 3. **Review Logs**
    - Check the terminal logs for any error messages and debug accordingly.
+4. **Sim Siddhi God Oracle**
+   - If you encounter any issues with the Sim Siddhi God Oracle, ensure you have the proper credentials for the OpenAI API.
+   - Then, ask it anything you want! It's a God Oracle with Sim Siddhi context, after all.
+    <div >
+    <img src="https://bafybeia7dr3aeh53mmqxnpwfga2zflp2u6msvwih4iiziwrfxct5ti4of4.ipfs.w3s.link/SimSiddhiChat.png" alt="SimSiddhi OpenAi Logo" width="50" height="50">
+    </div>  
 
 For further assistance, feel free to reach out to us at [jollysimsiddhi@gmail.com](mailto:jollysimsiddhi@gmail.com).
 

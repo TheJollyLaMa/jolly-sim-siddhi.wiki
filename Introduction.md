@@ -50,5 +50,14 @@ Soon to come! A console for managing your smart home devicees and data. Monitor 
 
 # 🔮 Consult the Oracles 🔮
 The Oracles are here to help!  They are the ones who scrub and analyze the data to provide insights and suggestions for improvements. The Oracles are behind the map filters and behind your smarthome console community suggestions.
+The Sim Siddhi God Oracle is currently being trained on the latest version and the oldest hiccups of Decent Smart Home Stewards around the earth.  
+<div>
+    <h1>
+        <img src="https://bafybeia7dr3aeh53mmqxnpwfga2zflp2u6msvwih4iiziwrfxct5ti4of4.ipfs.w3s.link/SimSiddhiChat.png" alt="SimSiddhi OpenAi Logo" width="50" height="50">
+    </h1>
+</div>
 
+
+# 🌍 The Map
+When people share their smarthome location data, they are plotted on the map and their data is used to provide a more localized understanding of relationships and value exchanges.
 The map is a visual representation of the global smarthome community and the value it creates.  Zoom all the way and see whatever information each smarthome chooses to share.  Zoom in to your own house and get a good look at your control console. Zoom out and filter the data to see global trends and emergent events in the smarthome community.  The message center has suggestions from the Oracles informed by the community data.  It may tell you a better time to use energy according to weather events, or suggest crops that continuously grow in your area.  The Oracles may suggest a local event that you would enjoy or a local business that could use your support based on your health data.  The Oracles are here to help you live a more abundant life.  
