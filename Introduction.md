@@ -47,6 +47,15 @@ Home is where the heart is.
 
 # 🖥️ SmartHome Console
 Soon to come! A console for managing your smart home devicees and data. Monitor your home's energy usage, security, water quality and consumption, garden, pets and more from a web browser. 
+// smarthome logo
+
+<div>
+    <h1>
+       <a href="https://github.com/TheJollyLaMa/Arduino_Smarthome"><img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="50" height="50"></a>
+    </h1>
+</div>
+
+
 
 # 🔮 Consult the Oracles 🔮
 The Oracles are here to help!  They are the ones who scrub and analyze the data to provide insights and suggestions for improvements. The Oracles are behind the map filters and behind your smarthome console community suggestions.
