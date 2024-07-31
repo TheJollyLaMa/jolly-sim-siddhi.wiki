@@ -46,9 +46,11 @@ Home is where the heart is.
 
 
 # 🖥️ SmartHome Console
-Soon to come! A console for managing your smart home devicees and data. Monitor your home's energy usage, security, water quality and consumption, garden, pets and more from a web browser. 
-// smarthome logo
+Soon to come! A console for managing your smart home devicees and data. Monitor your home's energy usage, security, water quality and consumption, garden, pets and more from a web browser.
+Send this verifiable data to the blockchain and IPFS to earn rewards and improve the global community of smart homes. Let everyone around you know what you're doing to make your home more secure, efficient, fun, abundant, healthy, social, and financially secure.
 
+For now, you can check out the old repo of the console by clicking the icon below.
+Many of the new ideas were inspired by the successes of the old console.
 <div>
     <h1>
        <a href="https://github.com/TheJollyLaMa/Arduino_Smarthome"><img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="50" height="50"></a>
