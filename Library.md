@@ -1,6 +1,7 @@
 # SmartHome Library
 
 ## The Energy Around Us
+- [PJKBook](http://www.free-energy-info.tuks.nl/index.html)
 
 ## Water is Life
 
