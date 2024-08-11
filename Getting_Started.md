@@ -54,11 +54,15 @@ Follow these steps to set up the project on your local machine:
     Create a `.env` file in the root directory and add the following environment variables. These will be used to interact with your web3.storage account and some other Decent and Smart Home features.:
 
     ```env
-        AGENT_DID= 
-        PRIVATE_KEY=
+        GOOGLE_APPLICATION_CREDENTIALS=/GoogleAPIs.json
+        AGENT_DID=did:key:
+        PRIVATE_KEY=Mg
+        JOLLYSIMSIDDHI_SPACE_PROOF=
         W3UP_KEY_PRIVATE=
-        OPENAI_API_KEY=
-        OPENAI_PROJECT_ID=
+        OPENAI_API_KEY=sk-proj-
+        OPENAI_PROJECT_ID=proj_
+        OPENAI_ASSISTANT_ID=asst_
+        OPENAI_THREAD_ID=thread_
     ```
 
 ---
@@ -106,7 +110,7 @@ Follow these steps to set up the project on your local machine:
 To start the project locally, run:
 
 ```sh
-npm start
+npm run dev
 ```
 
 ## Using the Platform
