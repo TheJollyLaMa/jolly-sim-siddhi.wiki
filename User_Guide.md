@@ -50,7 +50,7 @@ If your wallet has access, a youtube icon will appear in the bottom right corner
 </div>
 
 
-If your wallet has access, an OpenAI icon will appear in the bottom right corner.  You must have a .openai file with proper credentials for the OpenAI API. Then ...
+If your wallet has access, an OpenAI icon will appear in the bottom left corner.  You must have a .openai file with proper credentials for the OpenAI API. Then ...
 
 •	Click the OpenAI icon on the bottom toolbar.
 •	Chat with the Ai Assistant about your smarthome and get suggestions on how to improve your home and your life within the Decent Smart Home ecosystem.

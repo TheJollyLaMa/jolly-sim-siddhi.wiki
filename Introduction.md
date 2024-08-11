@@ -8,6 +8,8 @@ Jolly Sim Siddhi is an innovative project aimed at revolutionizing the smart hom
 - **Blockchain Integration:** Utilize blockchain for secure and transparent transactions.
 - **Smart Home Connectivity:** Connect and manage various smart home devices to live a more efficient, sustainable life.
 - **Community Rewards:** Earn rewards for contributing data and participating in the ecosystem.
+- **OpenAi Assistant:** Get insights and suggestions from the Oracles to improve your smart home experience.
+
 
 <div>
     <h1>

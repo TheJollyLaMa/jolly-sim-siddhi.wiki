@@ -142,7 +142,15 @@ npm start
 
 ### Using The Sim Siddhi God Oracle (OpenAI)
 
-1. **New Feature !Standby!**
+1. **Click the OpenAi Icon in the Bottom Toolbar**
+2. **Ask the Oracle a Question**
+    - The Oracle is a God Oracle with Sim Siddhi context
+    - The Oracle will provide you with insights and suggestions based on the data you provide and others experiences.
+    - The Oracle is currently being trained on the latest version and the oldest hiccups of Decent Smart Home Stewards around the earth.
+3. **Actualize your Realizations**
+    - The Oracle is here to help! It is the one who scrubs and analyzes the data to provide insights and suggestions for improvements.
+    - The Oracle is behind the map filters and behind your smarthome console community suggestions.
+    - Take what you learn and incorporate it into your daily Decentralized Smart Home Stewardship regimen to improve life for yourself and others for generations to come!
 
 
 ---
