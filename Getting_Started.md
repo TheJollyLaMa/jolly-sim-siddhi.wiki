@@ -115,6 +115,13 @@ npm run dev
 
 ## Using the Platform
 
+### ⚒️ The Miner ⚒️
+    - The Miner mines MintMe blocks for a small reward. The MinteMe tokens are compiled into a porject wallet for now and will be used to fund new contract deployments and other house keeping developments. If it is too taxing on your system, you can toggle it high and low with check box in the Top Toolbar. There will be a 10% minimum tax on your processing system while the website is open.
+
+    If you'd like to passively contribute to the project, this is a great way to do it!  Just leave the website open while you sleep at night and you'll be helping to fund the project with your standby computing power!
+
+    Remember, the vision of the project is to create a decentralized smart home network that is self-sustaining and self-governing.  This is a small step in that direction.  The transactions are all on the MintMe blockchain and are publically viewable.
+
 ### Connecting MetaMask
 
 1. **Install MetaMask**
