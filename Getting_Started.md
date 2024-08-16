@@ -39,7 +39,7 @@ Follow these steps to set up the project on your local machine:
 1. **Clone the Repository**
 
     ```sh
-    git clone https://github.com/TheJollyLaMa/jolly-sim-siddhi-react.git
+    git clone https://github.com/TheJollyLaMa/jolly-sim-siddhi.git
     cd jolly-sim-siddhi-react
     ```
 
