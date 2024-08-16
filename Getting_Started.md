@@ -40,7 +40,7 @@ Follow these steps to set up the project on your local machine:
 
     ```sh
     git clone https://github.com/TheJollyLaMa/jolly-sim-siddhi.git
-    cd jolly-sim-siddhi-react
+    cd jolly-sim-siddhi
     ```
 
 2. **Install Dependencies**
