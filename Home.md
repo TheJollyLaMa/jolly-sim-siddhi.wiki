@@ -4,9 +4,9 @@ Welcome to the Jolly Sim Siddhi wiki!
 
 ### Show your support 
 - 🌟[Star this repository](https://img.shields.io/github/stars/TheJollyLaMa/jolly-sim-siddhi?style=social)
-- <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20">[MintMe](https://www.mintme.com/token/DecentSmartHomes)
 - 🤝[Reach Out](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Contact-and-Support)
-- <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20">[SHT Token](https://polygonscan.com/token/0x81ccef6414d4cdbed9fd6ea98c2d00105800cd78)
+- <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20"><img src="https://bafybeig67sj4te7xkz5ku67ksnhxdfzikblc77gsecv53owxe6b4z5aega.ipfs.w3s.link/MintMeLogo.png" alt="MintMe Logo" width="10" height="10">[MintMe](https://www.mintme.com/token/DecentSmartHomes)
+- <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20"><img src="https://bafybeic5bvnkjejuxbogn2n7lyzfyf5l6glgzrxkidjwj4yvhyci5haoca.ipfs.w3s.link/PolygonLogo.png" alt="web3.storage Logo" width="10" height="10">[SHT Token](https://polygonscan.com/token/0x81ccef6414d4cdbed9fd6ea98c2d00105800cd78)
 
 ## Table of Contents
 - [Introduction](https://github.com/TheJollyLaMa/jolly-sim-siddhi/wiki/Introduction)
