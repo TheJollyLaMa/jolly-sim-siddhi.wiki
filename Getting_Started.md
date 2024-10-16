@@ -130,6 +130,15 @@ Remember, the vision of the project is to create a decentralized smart home netw
    - Open the Jolly Sim Siddhi application in your browser.
    - Click on the MetaMask icon and connect your wallet.
 
+
+### Providing Liquidity on Quickswap
+
+1. **Swap**
+    - Click on swap. Enter the SHT token contract into quickswap and purchase the necessary tokens to provide liquidity.
+2. **Pool**
+    - Provide liquidity on the polygon network through Quickswap or any other decentralized exchange to help support th eproject and collec the fees from the automatic market maker.
+
+
 ### Submitting Your Email for Rewards
 
 1. **Navigate to the Connect Smart Home Dropdown**
