@@ -9,7 +9,8 @@ Jolly Sim Siddhi is an innovative project aimed at revolutionizing the smart hom
 - **Javascript Miner:** Use your browser to help fund the project with your standby computing power.
 - **Smart Home Connectivity:** Connect and manage various smart home devices to live a more efficient, sustainable life.
 - **Community Rewards:** Earn rewards for contributing data and participating in the ecosystem.
-- **OpenAi Assistant:** Get insights and suggestions from the Oracles to improve your smart home experience.
+- **OpenAi Assistants:** Get insights and suggestions from the Oracles to improve your smart home experience.
+
 
 
 <div>
@@ -35,6 +36,8 @@ Home is where the heart is.
 - **Energy Optimization:** Share your energy usage data to help optimize energy consumption and bring awareness to alternative forms of energy.
 - **Security Monitoring:** Contribute security data to improve home security systems and prevent potential threats.
 - **Food Forest Menu:** Share your food forest data to improve food security and provide insights into local food production.
+- **ComposToken:** <img src="https://bafybeigyxy4hs6pweqofwikwlwmvxyykwlhr3yxx4fg3th6aflvdf5ekha.ipfs.w3s.link/ComposToken.gif" alt="ComposToken Logo" width="30" height="30">
+ Use ComposToken to help raise your local neighborhood's quality of life. [ComposToken](https://www.mintme.com/token/ComposToken)
 - **World Seed Bank:** Share your seed data to improve seed diversity and provide insights into local plant species.
 - **Fun Gus map:** Share your mushroom data to help Earth preserve and improve the health of its soil.
 - **Health Insights:** Share health data to improve health monitoring and provide insights into personal well-being.
@@ -43,7 +46,7 @@ Home is where the heart is.
 
 # 🛠️ Project Developement Needs and Opportunities
 
-- **Local Steward:** Whatever we're going to do together ... it starts right at our homes!  So ... What do you need to make this REAL for you?  At Your home? What are some important data points you can collect manually? Where is automation possible and useful?  What data do you need to make your home more secure?  What data do you need to make your home more efficient?  What data do you need to make your home more fun?  What data do you need to make your home more abundant?  What data do you need to make your home more healthy?  What data do you need to make your home more social?  What data do you need to make your home more financially secure? 
+- **Local Steward:** Whatever we're going to do together ... it starts right at our homes!  So ... What do you need to make this REAL for you?  At Your home? What are some important data points you can collect manually? Where is automation possible and useful?  What data do you need to make your home more secure?  What data do you need to make your home more efficient?  What data do you need to make your home more fun?  What data do you need to make your home more abundant?  What data do you need to make your home more healthy?  What data do you need to make your home more social?  What data do you need to make your home more financially secure? Get started with [DecentSmartHomes on MintMe](https://www.mintme.com/token/DecentSmartHomes) with the bounties and token shops or start a compost program with <img src="https://bafybeigyxy4hs6pweqofwikwlwmvxyykwlhr3yxx4fg3th6aflvdf5ekha.ipfs.w3s.link/ComposToken.gif" alt="ComposToken Logo" width="30" height="30"> [ComposToken](https://www.mintme.com/token/ComposToken) <img src="https://bafybeigyxy4hs6pweqofwikwlwmvxyykwlhr3yxx4fg3th6aflvdf5ekha.ipfs.w3s.link/ComposToken.gif" alt="ComposToken Logo" width="30" height="30"> to build local community value and trust while improving the environmetn and food chain.
 - **Global Steward:** What data does the world need to pay attention to that we can collect right at home?  What data will be useful for the world's smarthomes?  Oracles will need to be envisioned and codified.  See a relationship worth notifying everybody about?  See an area of the world badly in need of smarter homes?  Notice some homes that are living in the dark ages of web2 and could use some help realizing their inherant abundance?
 - **Developer:** We need developers to help us build the tools that will make this possible.  Localized actuation, Globalized Oracles, walk the walk and talk the talk, jacks of all trades willing to wear many different hats and create peace in the midst of danger. Computational, Social, Infrastucturl - all hands on deck!
 - **Liquidity Provider:** Provide liquidity on the polygon network through quickswap or any other decentralized exchange.  This will help us to provide rewards to the community and to fund the project while onboarding new develpers. As SHT tokens are swapped, you will be collecting the fees for having provided the liquidity. This is one of the most basic ways we can build value right home - by staking our tokens in the liquidity pool, we will be providing a service to the community and will be rewarded for it.  When people want to trade out their SHT tokens, we want them to be able to.  When Smart Home Stewards want to buy in to their Smarthome, there will be enough SHT available to do so. Learn more in the User Guide of this wiki.

@@ -59,7 +59,9 @@ Permaculture is a holistic approach that integrates land, resources, people, and
 
 - [Compost Gold]()
      Your compost has value!  Not only will you lessen the need for waste management and landfills but you will also return and preserve the value of your the soil you grow in! Check out Compost tokens to get your local community started on a new way of thinking about waste and abundance.
+     <br/>
      <img src="https://bafybeigyxy4hs6pweqofwikwlwmvxyykwlhr3yxx4fg3th6aflvdf5ekha.ipfs.w3s.link/ComposToken.gif" alt="ComposToken Logo" width="20" height="20"><img src="https://bafybeig67sj4te7xkz5ku67ksnhxdfzikblc77gsecv53owxe6b4z5aega.ipfs.w3s.link/MintMeLogo.png" alt="MintMe Logo" width="10" height="10"> **ComposToken:** ComposToken is a new way to generate, store, and exchange wealth at home - while accounting for it on a Global Market! It is a token that is minted by the community and can be used to reward stewards for their shared data and participation in bettering their local environment through various composting methods. It's a great way to onboard new Food Forest Warriors and Decent Smart Home Stewards.  Learn more here: [ComposToken](https://www.mintme.com/token/ComposToken)
+     <br/>
     Transform your waste to meet your energy needs! Grow food with the composted kitchen scraps or use a biogas collector to gather the hydrocarbons excreted by decomposers. Either way, stop paying the garbage man to take it away and start using your neighbors waste to build local value for each other!
 
 
