@@ -16,44 +16,32 @@
 - [Karma Culture]()
      Learn about what grows naturally in your area and link up with neighbors, local and global, for seeds and starts.
      Permaculture is an approach to agricultural and social design that focuses on simulating or directly utilizing the patterns and features observed in natural ecosystems. The term permaculture was coined in the 1970s by Bill Mollison and David Holmgren, derived from “permanent agriculture” and “permanent culture.”
-
-Key Principles of Permaculture
-
-	1.	Care for the Earth: Ensuring all life systems can continue and multiply.
-	2.	Care for the People: Providing for people to access resources necessary for their existence.
-	3.	Fair Share (Return of Surplus): Redistributing surplus to support the first two principles.
-
-Core Concepts
-
-	•	Design Philosophy: Permaculture involves thoughtful design and maintenance of agriculturally productive ecosystems, which have the diversity, stability, and resilience of natural ecosystems.
-	•	Sustainability: It aims to create systems that are ecologically sound and economically viable, reducing dependency on non-renewable resources.
-	•	Observation: Successful permaculture practices rely heavily on observing natural systems and mimicking them to create productive environments.
-	•	Integration: Elements within a permaculture design are integrated and interdependent, ensuring the efficiency and resilience of the system.
-
-Applications of Permaculture
-
-	•	Agriculture: Implementing sustainable farming techniques that enhance biodiversity, improve soil health, and reduce waste.
-	•	Urban Permaculture: Applying permaculture principles in urban environments to create green spaces, community gardens, and sustainable living practices.
-	•	Water Management: Designing landscapes to harvest and manage water efficiently, promoting natural water cycles and reducing erosion.
-	•	Building Design: Constructing energy-efficient buildings using sustainable materials and methods.
-
-Practical Techniques
-
-	•	Companion Planting: Growing certain plants together to enhance growth, repel pests, and improve soil health.
-	•	Permaculture Zones: Organizing a space into zones based on how often elements within each zone are used, facilitating efficient energy use and resource management.
-	•	Forest Gardening: Creating a multi-layered garden that mimics a natural forest, incorporating various plants to create a self-sustaining ecosystem.
-
-Benefits of Permaculture
-
-	•	Environmental Sustainability: Promotes biodiversity, conserves resources, and reduces pollution.
-	•	Economic Resilience: Reduces reliance on external inputs and promotes self-sufficiency.
-	•	Social Benefits: Encourages community involvement, education, and cooperation.
-
-Resources for Further Learning
-
-	•	Permaculture Research Institute
-	•	Permaculture Principles
-	•	Bill Mollison’s Permaculture: A Designer’s Manual
+- [Key Principles of Permaculture]()
+	Care for the Earth: Ensuring all life systems can continue and multiply.
+	Care for the People: Providing for people to access resources necessary for their existence.
+	Fair Share (Return of Surplus): Redistributing surplus to support the first two principles.
+- [Core Concepts]()
+	Design Philosophy: Permaculture involves thoughtful design and maintenance of agriculturally productive ecosystems, which have the diversity, stability, and resilience of natural ecosystems.
+	Sustainability: It aims to create systems that are ecologically sound and economically viable, reducing dependency on non-renewable resources.
+	Observation: Successful permaculture practices rely heavily on observing natural systems and mimicking them to create productive environments.
+	Integration: Elements within a permaculture design are integrated and interdependent, ensuring the efficiency and resilience of the system.
+- [Applications of Permaculture]()
+	Agriculture: Implementing sustainable farming techniques that enhance biodiversity, improve soil health, and reduce waste.
+	Urban Permaculture: Applying permaculture principles in urban environments to create green spaces, community gardens, and sustainable living practices.
+	Water Management: Designing landscapes to harvest and manage water efficiently, promoting natural water cycles and reducing erosion.
+	Building Design: Constructing energy-efficient buildings using sustainable materials and methods.
+- [Practical Techniques]()
+	Companion Planting: Growing certain plants together to enhance growth, repel pests, and improve soil health.
+	Permaculture Zones: Organizing a space into zones based on how often elements within each zone are used, facilitating efficient energy use and resource management.
+	Forest Gardening: Creating a multi-layered garden that mimics a natural forest, incorporating various plants to create a self-sustaining ecosystem.
+- [Benefits of Permaculture]()
+	Environmental Sustainability: Promotes biodiversity, conserves resources, and reduces pollution.
+	Economic Resilience: Reduces reliance on external inputs and promotes self-sufficiency.
+	Social Benefits: Encourages community involvement, education, and cooperation.
+- [Resources for Further Learning]()
+	Permaculture Research Institute
+	Permaculture Principles
+	Bill Mollison’s Permaculture: A Designer’s Manual
 
 Permaculture is a holistic approach that integrates land, resources, people, and the environment through mutually beneficial synergies, aiming to create sustainable and productive ecosystems.
 
@@ -126,6 +114,6 @@ Permaculture is a holistic approach that integrates land, resources, people, and
 
 ## Tales from the Crypt
 - [Liquidity Providing](https://docs.quickswap.exchange/how-to-guides/lp-liquidity-providing)
-    Provide liquidity on the polygon network through quickswap or any other decentralized exchange.  This will help us to provide rewards to the community and to fund the project while onboarding new develpers. As SHT tokens are swapped, you will be collecting the fees for having provided the liquidity. This is one of the most basic ways we can build value right home - by staking our tokens in the liquidity pool, we will be providing a service to the community and will be rewarded for it.  When people want to trade out their SHT tokens, we want them to be able to.  When Smart Home Stewards want to buy in to their Smarthome, there will be enough SHT available to do so. Learn more in the User Guide of this wiki.
+    Provide liquidity on the polygon network through quickswap or any other decentralized exchange.  This will help us to provide rewards to the community and to fund the project while onboarding new develpers. As SHT tokens are swapped, you will be collecting the fees for having provided the liquidity. This is one of the most basic ways we can build value right at home - by staking our tokens in the liquidity pool, we will be providing a service to the community and will be rewarded for it.  When people want to trade out their SHT tokens, we want them to be able to.  When Smart Home Stewards want to buy in to their Smarthome, there will be enough SHT available to do so. Learn more in the User Guide of this wiki.
     - <img src="https://bafybeihng2ftydabnfjxk6bnodu724mosh3j6bfyg4mafooc3a7lu4upa4.ipfs.w3s.link/Quickswap_Logo.png" alt="DecentSmartHome Logo" width="20" height="20">[Quickswap](https://quickswap.exchange/#/pools)<img src="https://bafybeihng2ftydabnfjxk6bnodu724mosh3j6bfyg4mafooc3a7lu4upa4.ipfs.w3s.link/Quickswap_Logo.png" alt="DecentSmartHome Logo" width="20" height="20">
     - <img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20">[SHT Token](https://polygonscan.com/token/0x81ccef6414d4cdbed9fd6ea98c2d00105800cd78)<img src="https://bafybeigr6ri2ythjbciusgjdvimjt74caymflc5ut4rmtrkhcoi2cr53ua.ipfs.w3s.link/DecentSmartHome.png" alt="DecentSmartHome Logo" width="20" height="20">
